@@ -1,0 +1,37 @@
+{
+    "SENSORNAME_ROLEID_MAP":[
+        {
+            "sensorName": "sheng_qtech_s5kjn1_wide",
+            "roleID": 0
+        },
+        {
+            "sensorName": "sheng_qtech_s5kjn1_gt24p128e_wide_eeprom",
+            "roleID": 0
+        },
+        {
+            "sensorName": "sheng_qtech_s5kjn1_gt9764_wide_actuator",
+            "roleID": 0
+        },
+        {
+            "sensorName": "sheng_aac_ov32d40_front",
+            "roleID":1
+        },
+        {
+            "sensorName": "sheng_aac_ov32d40_p24c64e_front_eeprom",
+            "roleID":1
+        },
+        {
+            "sensorName": "sheng_truly_ov02b1b_depth",
+            "roleID": 22
+        },
+        {
+            "sensorName": "sheng_truly_ov02b1b_depth_eeprom",
+            "roleID": 22
+        }
+    ],
+
+    "TOMBSTONE_FUNCTION":{
+        "isEnable": true,
+        "fileNumber": 20
+    }
+}
